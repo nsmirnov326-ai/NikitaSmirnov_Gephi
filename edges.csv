@@ -1,0 +1,22 @@
+Source,Target,Type,relation,weight,amount_usd_m
+npf_surgut,lot_surgut,Directed,Самовыкуп,88,88
+mfk,lot_szp,Directed,Победитель аукциона,6.05,6.05
+rabikom,lot_mechel,Directed,Победитель аукциона,13.3,13.3
+onexim,lot_norilsk,Directed,Победитель аукциона,170.1,170.1
+lukoil_buyer,lot_lukoil,Directed,Самовыкуп,35.01,35.01
+mfk,lot_sidanko,Directed,Победитель аукциона,130,130
+onexim,lot_nlmk,Directed,Победитель аукциона,31,31
+strateg,lot_murmansk,Directed,Победитель аукциона,4.125,4.125
+laguna,lot_yukos,Directed,Победитель аукциона,159,159
+novoship_buyer,lot_novoship,Directed,Самовыкуп,22.65,22.65
+nfk,lot_sibneft,Directed,Победитель аукциона,100.3,100.3
+nafta_buyer,lot_nafta,Directed,Победитель аукциона,20.01,20.01
+imperial,lukoil_buyer,Directed,Гарант / организатор,35.01,35.01
+imperial,lot_lukoil,Directed,Гарант / организатор,35.01,35.01
+onexim,lot_sidanko,Directed,Гарант / организатор,130,130
+mfk,lot_nlmk,Directed,Гарант / организатор,31,31
+menatep,strateg,Directed,Гарант / организатор,4.125,4.125
+menatep,laguna,Directed,Гарант / организатор,159,159
+tokobank,novoship_buyer,Directed,Гарант / организатор,22.65,22.65
+sbs,nfk,Directed,Гарант / организатор,100.3,100.3
+unibest,nafta_buyer,Directed,Гарант / организатор,20.01,20.01
